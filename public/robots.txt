@@ -1,0 +1,39 @@
+# ====================================================
+# Robots.txt for https://terminaldoor.com
+# Last updated: 2025-09-17
+# ====================================================
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://terminaldoor.com/sitemap.xml
+
+# Important pages for better indexing
+Allow: /products
+Allow: /about
+Allow: /contact
+Allow: /faq
+Allow: /projects
+Allow: /security-doors
+Allow: /plain-doors
+Allow: /punch-doors
+Allow: /stainless-hollow-doors
+Allow: /glass-doors
+Allow: /frame-doors
+Allow: /wood-like-doors
+Allow: /fire-doors
+
+# Block admin and development files
+Disallow: /admin
+Disallow: /src/
+Disallow: /node_modules/
+Disallow: *.json$
+Disallow: *.ts$
+Disallow: *.tsx$
+
+# Crawl-delay (to reduce server load, some bots respect it)
+Crawl-delay: 1
+
+# Host declaration (optional, not used by Google but supported by Yandex)
+Host: https://terminaldoor.com

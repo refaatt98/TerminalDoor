@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  
+  <!-- Homepage -->
+  <url>
+    <loc>https://terminaldoor.com/</loc>
+    <lastmod>2025-09-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/"/>
+  </url>
+  
+  <!-- About Page -->
+  <url>
+    <loc>https://terminaldoor.com/about</loc>
+    <lastmod>2025-09-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/about"/>
+  </url>
+  
+  <!-- Products Main Page -->
+  <url>
+    <loc>https://terminaldoor.com/products</loc>
+    <lastmod>2025-09-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/products"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/products"/>
+  </url>
+  
+  <!-- Admin Page -->
+  <url>
+    <loc>https://terminaldoor.com/admin</loc>
+    <lastmod>2025-09-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/admin"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/admin"/>
+  </url>
+  
+  <!-- Contact Page -->
+  <url>
+    <loc>https://terminaldoor.com/contact</loc>
+    <lastmod>2025-09-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/contact"/>
+  </url>
+  
+  <!-- FAQ Page -->
+  <url>
+    <loc>https://terminaldoor.com/faq</loc>
+    <lastmod>2025-09-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/faq"/>
+  </url>
+  
+  <!-- Projects Page -->
+  <url>
+    <loc>https://terminaldoor.com/projects</loc>
+    <lastmod>2025-09-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/projects"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/projects"/>
+  </url>
+  
+  <!-- Company Page -->
+  <url>
+    <loc>https://terminaldoor.com/company</loc>
+    <lastmod>2025-09-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/company"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/company"/>
+  </url>
+  
+  <!-- Product Category Pages -->
+  <url>
+    <loc>https://terminaldoor.com/security-doors</loc>
+    <lastmod>2025-09-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/security-doors"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/security-doors"/>
+  </url>
+  
+  <url>
+    <loc>https://terminaldoor.com/plain-doors</loc>
+    <lastmod>2025-09-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/plain-doors"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/plain-doors"/>
+  </url>
+  
+  <url>
+    <loc>https://terminaldoor.com/punch-doors</loc>
+    <lastmod>2025-09-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/punch-doors"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/punch-doors"/>
+  </url>
+  
+  <url>
+    <loc>https://terminaldoor.com/stainless-hollow-doors</loc>
+    <lastmod>2025-09-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/stainless-hollow-doors"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/stainless-hollow-doors"/>
+  </url>
+  
+  <url>
+    <loc>https://terminaldoor.com/glass-doors</loc>
+    <lastmod>2025-09-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/glass-doors"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/glass-doors"/>
+  </url>
+  
+  <url>
+    <loc>https://terminaldoor.com/frame-doors</loc>
+    <lastmod>2025-09-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/frame-doors"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/frame-doors"/>
+  </url>
+  
+  <url>
+    <loc>https://terminaldoor.com/wood-like-doors</loc>
+    <lastmod>2025-09-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/wood-like-doors"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/wood-like-doors"/>
+  </url>
+  
+  <url>
+    <loc>https://terminaldoor.com/fire-doors</loc>
+    <lastmod>2025-09-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/fire-doors"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/fire-doors"/>
+  </url>
+  
+  <!-- Special Product Pages -->
+  <url>
+    <loc>https://terminaldoor.com/fire-doors/renaissance</loc>
+    <lastmod>2025-09-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/fire-doors/renaissance"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/fire-doors/renaissance"/>
+  </url>
+  
+  <url>
+    <loc>https://terminaldoor.com/glass-doors</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/glass-doors"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/glass-doors"/>
+  </url>
+  
+  <url>
+    <loc>https://terminaldoor.com/frame-doors</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/frame-doors"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/frame-doors"/>
+  </url>
+  
+  <url>
+    <loc>https://terminaldoor.com/wood-like-doors</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/wood-like-doors"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/wood-like-doors"/>
+  </url>
+  
+  <url>
+    <loc>https://terminaldoor.com/fire-doors</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/fire-doors"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/fire-doors"/>
+  </url>
+  
+  <!-- Special Product Pages -->
+  <url>
+    <loc>https://terminaldoor.com/fire-doors/renaissance</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/fire-doors/renaissance"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/fire-doors/renaissance"/>
+  </url>
+  
+  <url>
+    <loc>https://terminaldoor.com/security-doors/product</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/security-doors/product"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/security-doors/product"/>
+  </url>
+  
+  <url>
+    <loc>https://terminaldoor.com/moen</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/moen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/moen"/>
+  </url>
+  
+  <url>
+    <loc>https://terminaldoor.com/moen-parkour</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://terminaldoor.com/moen-parkour"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://terminaldoor.com/moen-parkour"/>
+  </url>
+  
+</urlset>

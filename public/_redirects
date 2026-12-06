@@ -1,0 +1,4 @@
+# Handle all routes for React SPA
+/punch-doors    /index.html   200
+/punch-doors/*  /index.html   200
+/*              /index.html   200
