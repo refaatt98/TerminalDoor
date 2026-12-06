@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64px" height="71px" viewBox="0 0 64 70" version="1.1">
+<g id="surface1">
+<path style="fill:none;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round;stroke:rgb(0%,0%,0%);stroke-opacity:1;stroke-miterlimit:4;" d="M 6.332275 39.791964 L 6.332275 1.018136 L 30.638367 1.018136 L 30.638367 39.791964 " transform="matrix(1.72973,0,0,1.707317,0,0)"/>
+<path style="fill:none;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round;stroke:rgb(0%,0%,0%);stroke-opacity:1;stroke-miterlimit:4;" d="M 27.454163 39.791964 L 27.454163 4.70173 L 9.514221 4.70173 L 9.514221 39.791964 " transform="matrix(1.72973,0,0,1.707317,0,0)"/>
+<path style="fill:none;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round;stroke:rgb(0%,0%,0%);stroke-opacity:1;stroke-miterlimit:4;" d="M 25.430725 27.638393 C 25.430725 28.27673 24.911316 28.796094 24.272217 28.796094 C 23.633118 28.796094 23.115967 28.27673 23.115967 27.638393 C 23.115967 26.997768 23.633118 26.480692 24.272217 26.480692 C 24.911316 26.480692 25.430725 26.997768 25.430725 27.638393 Z M 25.430725 23.009877 C 25.430725 23.648214 24.911316 24.167578 24.272217 24.167578 C 23.633118 24.167578 23.115967 23.648214 23.115967 23.009877 C 23.115967 22.369252 23.633118 21.852176 24.272217 21.852176 C 24.911316 21.852176 25.430725 22.369252 25.430725 23.009877 Z M 23.115967 23.007589 L 19.6427 23.007589 M 35.705994 40.080246 L 1.122375 40.080246 " transform="matrix(1.72973,0,0,1.707317,0,0)"/>
+</g>
+</svg>

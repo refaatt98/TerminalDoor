@@ -1,0 +1,288 @@
+/* eslint-disable */
+/* stylelint-disable */
+/* tailwindcss directives - required for Tailwind CSS to work */
+/* stylelint-disable-next-line at-rule-no-unknown */
+@tailwind base;
+/* stylelint-disable-next-line at-rule-no-unknown */
+@tailwind components;
+/* stylelint-disable-next-line at-rule-no-unknown */
+@tailwind utilities;
+/* end tailwindcss directives */
+/* stylelint-enable */
+/* eslint-enable */
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    --primary: 169 47% 40%;
+    --primary-foreground: 0 0% 100%;
+    
+    --primary-glow: 169 47% 55%;
+    --primary-dark: 169 57% 30%;
+
+    --secondary: 220 15% 96%;
+    --secondary-foreground: 220 63% 30%;
+
+    --muted: 220 15% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 220 63% 30%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 220 63% 30%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(169 47% 40%), hsl(169 47% 55%));
+    --gradient-hero: linear-gradient(135deg, hsl(169 57% 30% / 0.9), hsl(169 47% 40% / 0.8));
+    --gradient-game: linear-gradient(135deg, hsl(220 63% 10% / 0.8), hsl(169 47% 15% / 0.9));
+    --gradient-health: linear-gradient(90deg, hsl(0 80% 50%), hsl(45 90% 55%), hsl(120 80% 45%));
+    --gradient-money: linear-gradient(135deg, hsl(45 90% 55%), hsl(60 85% 65%));
+    --gradient-score: linear-gradient(135deg, hsl(280 70% 55%), hsl(320 65% 65%));
+    --shadow-elegant: 0 10px 30px -10px hsl(169 47% 40% / 0.3);
+    --shadow-glow: 0 0 40px hsl(169 47% 55% / 0.4);
+    --shadow-neon: 0 0 20px hsl(var(--primary) / 0.5), inset 0 0 20px hsl(var(--primary) / 0.1);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    /* Footer theme (HEX so you can tweak easily) */
+    --footer-start-hex: #2E2E2E; /* top color */
+    --footer-end-hex: #0b1220;   /* bottom color */
+    --footer-divider-hex: #3A3A3A; /* subtle line */
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+/* stylelint-disable at-rule-no-unknown */
+/* eslint-disable */
+@layer base {
+  * {
+    /* stylelint-disable-next-line at-rule-no-unknown */
+    @apply border-border;
+  }
+
+  body {
+    /* stylelint-disable-next-line at-rule-no-unknown */
+    @apply bg-background text-foreground;
+  }
+}
+/* eslint-enable */
+/* stylelint-enable at-rule-no-unknown */
+
+/* Footer gradient helper */
+.footer-gradient {
+  background: linear-gradient(180deg, var(--footer-start-hex) 0%, var(--footer-end-hex) 100%);
+}
+
+/* Smooth scroll for in-page anchors like /#about */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Prevent mobile browsers from auto-zooming on input fields */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="tel"],
+input[type="search"],
+textarea,
+select {
+  font-size: 16px !important;
+  /* Prevent iOS from zooming in on focus */
+  -webkit-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* Prevent automatic zooming on small text elements */
+body {
+  -webkit-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  /* Prevent pinch zoom issues */
+  touch-action: manipulation;
+}
+
+/* Mobile viewport is handled via meta tag. Global overflow guards for tiny screens */
+html, body, #root {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+*, *::before, *::after {
+  box-sizing: border-box;
+  min-width: 0; /* prevent flex children from overflowing */
+}
+img, video, canvas, svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Ensure proper mobile rendering */
+* {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/* Mobile hamburger menu button - ensure visibility on all devices */
+.mobile-menu-button {
+  min-width: 32px !important;
+  min-height: 24px !important;
+  z-index: 50 !important;
+  padding: 4px !important;
+}
+
+.mobile-menu-button span {
+  background-color: #ffffff !important;
+  height: 4px !important;
+  width: 100% !important;
+  display: block !important;
+  border-radius: 2px !important;
+  opacity: 1 !important;
+  transition: all 0.3s ease !important;
+}
+
+/* Legacy hamburger line support */
+.hamburger-line {
+  background-color: #ffffff !important;
+  border: none !important;
+  box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+  height: 4px !important;
+  width: 100% !important;
+  opacity: 1 !important;
+}
+
+.hamburger-line::before,
+.hamburger-line::after {
+  background-color: #ffffff !important;
+}
+
+/* Ensure hamburger menu button spans are white in all states */
+button:focus .hamburger-line,
+button:hover .hamburger-line,
+button:active .hamburger-line {
+  background-color: #ffffff !important;
+}
+
+/* Allow text selection for specific elements */
+/* Normal Mobile Menu Animations */
+@keyframes slideInRight {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideOutRight {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+p, h1, h2, h3, h4, h5, h6, span, div {
+  -webkit-user-select: text;
+  -khtml-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
+  user-select: text;
+}

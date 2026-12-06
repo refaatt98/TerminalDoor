@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="150" viewBox="0 0 300 150">
+  <!-- باب خشبي -->
+  <rect x="10" y="10" width="80" height="130" fill="#fff" stroke="#000" stroke-width="2"/>
+  <line x1="10" y1="30" x2="90" y2="30" stroke="#000" stroke-width="1.5"/>
+  <line x1="10" y1="60" x2="90" y2="60" stroke="#000" stroke-width="1.5"/>
+  <line x1="10" y1="90" x2="90" y2="90" stroke="#000" stroke-width="1.5"/>
+  <line x1="10" y1="120" x2="90" y2="120" stroke="#000" stroke-width="1.5"/>
+
+  <!-- باب زجاجي -->
+  <rect x="110" y="10" width="80" height="130" fill="#fff" stroke="#000" stroke-width="2"/>
+  <line x1="110" y1="75" x2="190" y2="75" stroke="#000" stroke-width="1.5"/>
+
+  <!-- باب ملتي لوك -->
+  <rect x="210" y="10" width="80" height="130" fill="#fff" stroke="#000" stroke-width="2"/>
+  <circle cx="270" cy="75" r="5" fill="#000"/>
+  <rect x="265" y="85" width="10" height="30" fill="#000"/>
+</svg>
